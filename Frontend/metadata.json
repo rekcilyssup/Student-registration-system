@@ -1,0 +1,5 @@
+{
+  "name": "Student Registration UI",
+  "description": "A frontend UI for the Student Registration System API, featuring a registration form and a student list.",
+  "requestFramePermissions": []
+}
